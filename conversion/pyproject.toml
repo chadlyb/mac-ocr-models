@@ -1,0 +1,16 @@
+[project]
+name = "pleias-ocr-tools"
+version = "0.0.0"
+requires-python = "==3.12.*"
+dependencies = [
+  "onnxruntime",
+  "numpy",
+  "opencv-python-headless",
+  "pillow",
+  "torch",
+  "safetensors",
+  "coremltools",
+  "jsonschema",
+]
+[tool.uv]
+package = false

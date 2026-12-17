@@ -1,0 +1,80 @@
+{
+  "name": "pleias-ocr",
+  "version": "2.0.0-final-geo9-v11d320-ln4",
+  "precision": "fp32",
+  "models": {
+    "det": "det.onnx",
+    "orient2_page": "orient2_page.onnx",
+    "orient2_line": "orient2_line.onnx",
+    "rec_base": "rec_base.onnx",
+    "rec_cjk": "rec_cjk.onnx",
+    "rec_rtl": "rec_rtl.onnx",
+    "rec_world": "rec_world.onnx",
+    "rec_hw_latin": "rec_hw_latin.onnx",
+    "linenet": "linenet_v4.onnx",
+    "math_enc": "math1d_v2_enc.onnx",
+    "math_dec": "math1d_v2_dec_step_kv.onnx",
+    "rel2": "rel2.onnx",
+    "rel2_gemb": "rel2_gemb.npy",
+    "route_v2_enc": "route_v2_enc.onnx",
+    "route_v2_page": "route_v2_page.onnx"
+  },
+  "lazy_models": [
+    "rec_hw_latin",
+    "linenet"
+  ],
+  "configs": {
+    "vocabs": "vocabs.json",
+    "math_config": "math1d_v2_config.json",
+    "math_vocab": "math1d_v2_vocab.json",
+    "pregate": "pregate_v0.json",
+    "accept": "accept_v2.json",
+    "hw_engram": "engram_v2_31lang"
+  },
+  "lms": {},
+  "hw_lms": {},
+  "defaults": {
+    "det_canvas": [
+      1024,
+      768
+    ],
+    "det_landscape": true,
+    "det_thr": 0.5,
+    "reg_thr": 0.5,
+    "reg_close": 15,
+    "region_classes": [
+      "signature",
+      "barcode",
+      "qr_code",
+      "image",
+      "separator"
+    ],
+    "slant": true,
+    "vertical": 3.0,
+    "dark_line": false,
+    "adaptive": true,
+    "adaptive_core": true,
+    "adaptive_trig": 12.0,
+    "adaptive_mh": 18.0,
+    "adaptive_max": 2048,
+    "orient2_thr": 0.9,
+    "orient2_vote": 0.8,
+    "orient2_min_lines": 5,
+    "route_window": 1,
+    "route_max_w": 512,
+    "hwdet_t": 0.5,
+    "pregate_thr": 0.15,
+    "accept_thr": 0.5,
+    "prose_splice": true,
+    "rel_comp": false,
+    "rel_emb_dim": 192,
+    "single_line_guard": true,
+    "fl_cont": true,
+    "rel_before": true,
+    "rel_spans": true,
+    "use_hw_engram": false,
+    "hw_engram_bw": 8,
+    "hw_engram_lru": 6,
+    "rel_decoder": "log_hjml"
+  }
+}

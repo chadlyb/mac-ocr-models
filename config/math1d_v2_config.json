@@ -1,0 +1,14 @@
+{
+  "arch": "Math1DV2",
+  "H": 96,
+  "max_w": 2048,
+  "d": 192,
+  "blocks": 6,
+  "enc_layers": 2,
+  "dec_layers": 3,
+  "heads": 8,
+  "ffn": 768,
+  "max_len": 320,
+  "nvoc": 2048,
+  "tokenizer": "bpe2048"
+}
