@@ -1,10 +1,8 @@
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
-1fba1981c877b730caae6b71c1fc3edeb65c9b779e3ad8466f275d8b19edd03f  ./README.md
-28134adfb9a6bd6bce2b064c4d84e1d3db154f7934a28ccefab4a452d0ad24c3  ./embedding.json
-4f379bd854e8f2442e911bf041eb2ae3f11561b9abcab352b56025eda03817d7  ./granite_embed.mlpackage/Data/com.apple.CoreML/model.mlmodel
-d432ab7396ffbc29c3d3ba85cac9ffc324052774ba2481e5e5764924a6f0319c  ./granite_embed.mlpackage/Data/com.apple.CoreML/weights/weight.bin.part-a
-10332ea51f4878d831fe6fdf6114310aa8f38039d2f633cfc5c2bb7578ec1a8b  ./granite_embed.mlpackage/Data/com.apple.CoreML/weights/weight.bin.part-b
-0d8418d93af35f6670d56cb6b2cbad86dbf5493e75c090259b76ea4277f4ad0c  ./granite_embed.mlpackage/Data/com.apple.CoreML/weights/weight.bin.part-c
-971501de3b91e1ac75a4fba8142bafc0cb264978bcbcbc4734a180bf2575d8b1  ./granite_embed.mlpackage/Data/com.apple.CoreML/weights/weight.bin.part-d
-c2c3eae7fd7f1c8ea9392dcbe8777878da2bbda5fe155a22ccce5ef54b83e13a  ./granite_embed.mlpackage/Manifest.json
+7d23d6509dbf70b18bb714b1a9b1c2a3af8daec5b25f645ab698a49d8b104787  ./README.md
+56d7d3acd44b25b848307787ef0bb52a9e39a27a14541d1d43f69250820456c8  ./embedding.json
+d96dbd4a79d202db0d478580b58c40d66fd9d5975b1428d64acd6ee1cea34f77  ./granite_embed.mlpackage/Data/com.apple.CoreML/model.mlmodel
+a6b99ef0b33b4a24e4ad6894696245839bd4fa8cd7e4ca4c6ad9594090e26a02  ./granite_embed.mlpackage/Data/com.apple.CoreML/weights/weight.bin.part-a
+b3674cd644908aa5b67bd7a0f45d47e6b6181c4b17f8fe91229d90b4c8fdcb73  ./granite_embed.mlpackage/Data/com.apple.CoreML/weights/weight.bin.part-b
+5a119873a80e4bf513f0c6a9beb84afba92732393d694d56745e8f8a1875b77c  ./granite_embed.mlpackage/Manifest.json
 4f2842d568e2724370aec203652a42ac783c7937f8347a1a2cc7506d71f1582f  ./tokenizer.json
