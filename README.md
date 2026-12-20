@@ -9,6 +9,7 @@ Core ML (FP32 `.mlpackage`) conversions of the [Pleias-OCR](https://huggingface.
 | `config/` | upstream pipeline configs, unchanged: `manifest.json`, `vocabs.json`, math configs, `pregate_v0.json`, `accept_v2.json`, `rel2_gemb.npy` |
 | `MODEL-README.md` | upstream model card, unchanged |
 | `conversion/` | the conversion scripts and the hash-locked Python env (`uv.lock`) used to produce `coreml/` |
+| `embedding/` | the semantic-search model: IBM `granite-embedding-97m-multilingual-r2` (Apache-2.0) as an FP16 `.mlpackage`, its `tokenizer.json` byte for byte, `embedding.json`, `LICENSE`. GitHub refuses files over 100 MB, so `weights/weight.bin` is stored as `weight.bin.part-a…d`; `tools/make_embedding_bundle.sh` joins them and checks `embedding/weight.bin.sha256` before compiling |
 | `SHA256SUMS` | hash of every file here; CI checks it with `shasum -a 256 -c SHA256SUMS` |
 
 Upstream: Hugging Face `PleIAs/Pleias-OCR`, commit `1b64b7684b082493708657aab7dd6fb39103ef70`, MIT. See `PROVENANCE.md` and `LICENSE`.

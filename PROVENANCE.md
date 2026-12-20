@@ -15,3 +15,6 @@
 
 ## Files copied unchanged from upstream
 `config/*` and `MODEL-README.md` (upstream `onnx/<file>` and `README.md`). They were byte-compared against the verified download.
+
+## embedding/ (semantic search)
+IBM `ibm-granite/granite-embedding-97m-multilingual-r2`, Hugging Face commit `d0638e6c9b1f30388df3fd3187951b547c422883`, Apache-2.0. Downloaded at that commit; every file's sha256 matched the HF LFS ids / blob ids and IBM's OpenSSF model-signing bundle (`model.sig`, DigiCert code-signing chain to International Business Machines Corporation). Weights read from safetensors only (no pickle, no remote code), converted to Core ML FP16; pooled embeddings match the fp32 reference with cosine >= 0.99995. `tokenizer.json` and `LICENSE` are IBM's files unchanged. `weights/weight.bin` (sha256 `181fd04e…5d32`) is split into four parts for GitHub's file-size limit. The full record (download, signature check, environment review) is kept with the conversion on the maintainer's machine and summarised in mac-ocr's `docs/EMBEDDING-MODEL.md`.
